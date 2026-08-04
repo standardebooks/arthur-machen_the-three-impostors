@@ -47,7 +47,7 @@
 		<meta property="schema:genre">Fiction</meta>
 		<meta property="schema:genre">Horror</meta>
 		<meta property="schema:additionalType">http://schema.org/Collection</meta>
-		<dc:abstract>Two flâneurs in Victorian London get caught up with the members of a secret society and their search for a rare Roman coin.</dc:abstract>
+		<meta property="schema:abstract">Two flâneurs in Victorian London get caught up with the members of a secret society and their search for a rare Roman coin.</meta>
 		<dc:description>
 			&lt;p&gt;Two idlers in London are sauntering in the streets when they pick up a coin dropped by a fleeing man. They keep meeting three persons, each time in a different disguise, who recount lurid tales. They seem to be looking for a spectacled man who regrets working with them, and has run away with a valuable coin …&lt;/p&gt;
 			&lt;p&gt;This novel is a Gothic horror classic, and takes the form of an episodic novel, with each chapter containing a story recounted by one of the three impostors. It contains “Novel of the Black Seal” and “Novel of the White Powder,” popular stories which have been widely anthologized.&lt;/p&gt;
